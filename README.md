@@ -2,7 +2,7 @@
 
 Nonlinear Pass-Through of Hydrocarbon Shocks
 
-​This repository contains the code, data, paper, and presentation video for my UNIL Advanced Data Analytics (Fall 2026) final project. The project investigates how global energy supply shocks (Brent Crude) asymmetrically impact safe-haven currency stress (CHF/USD).
+​This repository contains the code, data, and paper for my UNIL Advanced Data Analytics (Fall 2026) final project. The project investigates how global energy supply shocks (Brent Crude) asymmetrically impact safe-haven currency stress (CHF/USD).
   
 ​Standard linear macroeconomic models often assume symmetric pass-through, but this project tests that assumption by comparing traditional ensemble baselines against deep sequence models and unsupervised clustering.
   
